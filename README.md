@@ -172,6 +172,9 @@ For additional details, please refer to the blog post [Hello DCO, Goodbye CLA: S
 ## License
 
 The Spring PetClinic sample application is released under version 2.0 of the [Apache License](https://www.apache.org/licenses/LICENSE-2.0).
+Laboratory work: branch2 change A
+Laboratory work: branch2 change B
+Laboratory work: branch2 change C - final
 Laboratory work: branch1 change 1
 Laboratory work: branch1 change 2
-Laboratory work: branch1 change 3
+Laboratory work: branch1 change 3 - final
