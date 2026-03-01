@@ -176,3 +176,4 @@ Laboratory work: branch2 change A
 Laboratory work: branch2 change B
 Laboratory work: branch2 change C
 Extra change 1 in branch1
+Extra change 2 in branch1
